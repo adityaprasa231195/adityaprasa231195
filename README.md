@@ -2,7 +2,7 @@
 
 I'm **Aditya**.
 
-🌱 C , C++ & RUST
+🌱 Learning C , RUST & Verilog
 
 ---
 
